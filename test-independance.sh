@@ -31,7 +31,7 @@ echec=0
 echo "=== $(date '+%F %T') ; départ : souris $s0, trackball $t0" >> "$LOG"
 
 echo; echo "1/4  Souris réglées TRÈS LENTES."
-gsettings set $SOURIS speed -- -0.8
+gsettings set $SOURIS speed -0.8
 question "La Razer ou l'autre souris est-elle devenue très lente ?" oui
 question "Le trackball a-t-il changé de vitesse ?" non
 
