@@ -1,0 +1,4 @@
+# Trackball PORT Connect (récepteur Compx 2.4G, 25a7:fa61), installé par gestionnaire-trackball.
+# GNOME le règle alors avec org.gnome.desktop.peripherals.pointingstick, à part des souris.
+# L'étiquette trackball est effacée (et non mise à 0) : mutter teste seulement si elle existe.
+ACTION!="remove", SUBSYSTEM=="input", KERNEL=="event*", ATTRS{id/vendor}=="25a7", ATTRS{id/product}=="fa61", ATTRS{name}=="Compx 2.4G Receiver Mouse", ENV{ID_INPUT_POINTINGSTICK}="1", ENV{ID_INPUT_TRACKBALL}=""
